@@ -1,0 +1,1299 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الشروط والأحكام - DocTranslate AI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2d5af1;
+            --primary-dark: #1a3dc7;
+            --secondary: #00d4aa;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gray: #64748b;
+            --gray-light: #e2e8f0;
+            --border-radius: 12px;
+            --shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.15);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fb;
+            color: var(--dark);
+            line-height: 1.8;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--dark) 0%, #1e293b 100%);
+            color: white;
+            padding: 2.5rem 0;
+            margin-bottom: 3rem;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+            header::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                right: 0;
+                width: 300px;
+                height: 300px;
+                background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+                border-radius: 50%;
+                transform: translate(30%, -30%);
+            }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 1.5rem;
+        }
+
+        .logo-icon {
+            background: var(--primary);
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+        }
+
+        .logo-text {
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+
+            .logo-text span {
+                color: var(--secondary);
+            }
+
+        .header-content h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .header-content p {
+            color: #cbd5e1;
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background-color: white;
+            padding: 1rem 2rem;
+            border-radius: var(--border-radius);
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow);
+        }
+
+            .breadcrumb nav {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                flex-wrap: wrap;
+            }
+
+            .breadcrumb a {
+                color: var(--gray);
+                text-decoration: none;
+                transition: var(--transition);
+            }
+
+                .breadcrumb a:hover {
+                    color: var(--primary);
+                }
+
+            .breadcrumb i {
+                font-size: 0.8rem;
+                color: var(--gray);
+            }
+
+        /* Terms Content */
+        .terms-content {
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 3rem;
+            box-shadow: var(--shadow);
+            margin-bottom: 3rem;
+        }
+
+        .terms-section {
+            margin-bottom: 3.5rem;
+        }
+
+            .terms-section:last-child {
+                margin-bottom: 0;
+            }
+
+            .terms-section h2 {
+                color: var(--primary);
+                font-size: 1.9rem;
+                margin-bottom: 1.5rem;
+                padding-bottom: 0.8rem;
+                border-bottom: 3px solid var(--gray-light);
+                display: flex;
+                align-items: center;
+                gap: 12px;
+            }
+
+                .terms-section h2 i {
+                    color: var(--secondary);
+                    width: 40px;
+                    height: 40px;
+                    background-color: rgba(0, 212, 170, 0.1);
+                    border-radius: 10px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+
+            .terms-section h3 {
+                color: var(--dark);
+                font-size: 1.4rem;
+                margin: 1.8rem 0 1rem;
+                padding-right: 1rem;
+                border-right: 3px solid var(--primary);
+            }
+
+            .terms-section p {
+                color: var(--gray);
+                margin-bottom: 1.2rem;
+                text-align: justify;
+                line-height: 1.9;
+            }
+
+            .terms-section ul, .terms-section ol {
+                margin: 1.2rem 0 1.2rem 2.5rem;
+                color: var(--gray);
+            }
+
+            .terms-section li {
+                margin-bottom: 0.8rem;
+                padding-right: 0.5rem;
+            }
+
+        .important-note {
+            background-color: rgba(239, 68, 68, 0.05);
+            border-right: 4px solid var(--error, #ef4444);
+            padding: 1.8rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            position: relative;
+        }
+
+            .important-note::before {
+                content: '!';
+                position: absolute;
+                top: -15px;
+                right: -15px;
+                width: 30px;
+                height: 30px;
+                background-color: var(--error, #ef4444);
+                color: white;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: bold;
+                font-size: 1.2rem;
+            }
+
+            .important-note h4 {
+                color: var(--error, #ef4444);
+                margin-bottom: 0.8rem;
+                font-size: 1.2rem;
+            }
+
+        .warning-box {
+            background-color: rgba(245, 158, 11, 0.05);
+            border: 2px solid var(--warning, #f59e0b);
+            padding: 1.8rem;
+            border-radius: var(--border-radius);
+            margin: 2rem 0;
+        }
+
+            .warning-box h4 {
+                color: var(--warning, #f59e0b);
+                margin-bottom: 0.8rem;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+
+        .info-box {
+            background-color: rgba(45, 90, 241, 0.05);
+            border: 2px solid var(--primary);
+            padding: 1.8rem;
+            border-radius: var(--border-radius);
+            margin: 2rem 0;
+        }
+
+            .info-box h4 {
+                color: var(--primary);
+                margin-bottom: 0.8rem;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+
+        /* Table Styles */
+        .terms-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.8rem 0;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+            .terms-table th {
+                background-color: var(--primary);
+                color: white;
+                text-align: right;
+                padding: 1.2rem;
+                font-weight: 600;
+            }
+
+            .terms-table td {
+                padding: 1.2rem;
+                border-bottom: 1px solid var(--gray-light);
+                color: var(--gray);
+            }
+
+            .terms-table tr:hover {
+                background-color: rgba(45, 90, 241, 0.02);
+            }
+
+        /* Definitions List */
+        .definitions-list {
+            background-color: #f8fafc;
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+
+        .definition-item {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px dashed var(--gray-light);
+        }
+
+            .definition-item:last-child {
+                margin-bottom: 0;
+                padding-bottom: 0;
+                border-bottom: none;
+            }
+
+        .definition-term {
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .definition-desc {
+            color: var(--gray);
+            padding-right: 1rem;
+        }
+
+        /* Acceptance Section */
+        .acceptance-section {
+            background-color: #f8fafc;
+            border-radius: var(--border-radius);
+            padding: 3rem;
+            text-align: center;
+            margin: 3rem 0;
+            border: 2px dashed var(--gray-light);
+        }
+
+            .acceptance-section h3 {
+                color: var(--primary);
+                margin-bottom: 1.5rem;
+                font-size: 1.6rem;
+            }
+
+            .acceptance-section p {
+                color: var(--gray);
+                margin-bottom: 2rem;
+                max-width: 800px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+        /* Contact Section */
+        .contact-section {
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 3rem;
+            box-shadow: var(--shadow);
+            margin-bottom: 3rem;
+            border-top: 5px solid var(--primary);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-method {
+            background-color: #f8fafc;
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+
+            .contact-method:hover {
+                border-color: var(--primary);
+                transform: translateY(-5px);
+                box-shadow: var(--shadow);
+            }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background-color: rgba(45, 90, 241, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-method h4 {
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .contact-method p {
+            color: var(--gray);
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .contact-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: var(--transition);
+        }
+
+            .contact-link:hover {
+                color: var(--primary-dark);
+                gap: 10px;
+            }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 3rem 0 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-column h4 {
+            color: var(--secondary);
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .footer-link {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+            .footer-link:hover {
+                color: white;
+            }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #334155;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+
+        /* Language Switcher */
+        .language-switcher {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+        }
+
+        .language-btn {
+            background-color: white;
+            color: var(--dark);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+            .language-btn:hover {
+                background-color: var(--primary);
+                color: white;
+                transform: scale(1.1);
+            }
+
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background-color: var(--primary);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: none;
+            z-index: 1000;
+        }
+
+            .back-to-top:hover {
+                background-color: var(--primary-dark);
+                transform: translateY(-5px);
+            }
+
+        /* Print Button */
+        .print-button {
+            position: fixed;
+            bottom: 90px;
+            left: 20px;
+            background-color: var(--secondary);
+            color: var(--dark);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: none;
+            z-index: 1000;
+        }
+
+            .print-button:hover {
+                background-color: #00c29c;
+                transform: translateY(-3px);
+            }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .terms-content, .contact-section {
+                padding: 2.5rem;
+            }
+
+            .header-content h1 {
+                font-size: 2.4rem;
+            }
+
+            .logo-text {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .terms-content, .contact-section {
+                padding: 2rem;
+            }
+
+            .header-content h1 {
+                font-size: 2rem;
+            }
+
+            .logo-text {
+                font-size: 1.8rem;
+            }
+
+            .logo-icon {
+                width: 50px;
+                height: 50px;
+                font-size: 24px;
+            }
+
+            .terms-section h2 {
+                font-size: 1.6rem;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .language-switcher, .back-to-top, .print-button {
+                left: 15px;
+            }
+
+            .print-button {
+                bottom: 85px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .terms-content, .contact-section, .acceptance-section {
+                padding: 1.5rem;
+            }
+
+            .header-content {
+                padding: 0 1rem;
+            }
+
+                .header-content h1 {
+                    font-size: 1.8rem;
+                }
+
+            .breadcrumb {
+                padding: 1rem;
+            }
+
+            .terms-section h2 {
+                font-size: 1.4rem;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+            }
+
+                .terms-section h2 i {
+                    align-self: flex-start;
+                }
+
+            .terms-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            .language-switcher, .back-to-top, .print-button, .breadcrumb, footer {
+                display: none;
+            }
+
+            .terms-content, .contact-section {
+                box-shadow: none;
+                padding: 0;
+                margin-bottom: 1rem;
+            }
+
+            body {
+                background-color: white;
+                font-size: 12pt;
+            }
+
+            .container {
+                max-width: 100%;
+            }
+
+            header {
+                background: none;
+                color: black;
+                padding: 1rem 0;
+                margin-bottom: 1rem;
+            }
+
+            .header-content h1 {
+                color: black;
+            }
+
+            .header-content p {
+                color: #666;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button class="language-btn" onclick="window.location.href='index.html'">
+            <i class="fas fa-home"></i>
+        </button>
+    </div>
+
+    <!-- Print Button -->
+    <button class="print-button" onclick="window.print()" title="طباعة الشروط">
+        <i class="fas fa-print"></i>
+    </button>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <div class="logo-text">الشروط <span>والأحكام</span></div>
+                </div>
+                <h1>الشروط والأحكام العامة لاستخدام DocTranslate AI</h1>
+                <p>يرجى قراءة هذه الشروط والأحكام بعناية قبل استخدام خدماتنا. استخدامك لموقعنا أو خدماتنا يعني موافقتك على الالتزام بهذه الشروط.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="container">
+        <div class="breadcrumb">
+            <nav>
+                <a href="index.html">
+                    <i class="fas fa-home"></i>
+                    الرئيسية
+                </a>
+                <i class="fas fa-chevron-left"></i>
+                <span>الشروط والأحكام</span>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Terms Content -->
+    <div class="container">
+        <div class="terms-content">
+            <!-- Introduction -->
+            <div class="terms-section">
+                <h2><i class="fas fa-info-circle"></i> مقدمة وتعريفات</h2>
+
+                <div class="definitions-list">
+                    <div class="definition-item">
+                        <div class="definition-term">الموقع / الخدمة</div>
+                        <div class="definition-desc">يشير إلى موقع DocTranslate AI وجميع خدماته وتطبيقاته ومنصاته الإلكترونية.</div>
+                    </div>
+                    <div class="definition-item">
+                        <div class="definition-term">المستخدم</div>
+                        <div class="definition-desc">أي شخص يزور الموقع أو يستخدم أي من خدماته، سواء كان زائراً أو مشتركاً أو عميلاً.</div>
+                    </div>
+                    <div class="definition-item">
+                        <div class="definition-term">الخدمات</div>
+                        <div class="definition-desc">تشمل جميع خدمات ترجمة المستندات والملفات والخدمات الأخرى المقدمة عبر الموقع.</div>
+                    </div>
+                    <div class="definition-item">
+                        <div class="definition-term">المحتوى</div>
+                        <div class="definition-desc">يشمل النصوص والصور والملفات والبيانات والمعلومات التي يرفعها المستخدم أو ينتجها الموقع.</div>
+                    </div>
+                    <div class="definition-item">
+                        <div class="definition-term">الحساب</div>
+                        <div class="definition-desc">الحساب الشخصي الذي ينشئه المستخدم للوصول إلى الخدمات المميزة والميزات المتقدمة.</div>
+                    </div>
+                </div>
+
+                <p>تحدد هذه الشروط والأحكام القواعد واللوائح المنظمة لاستخدام موقع DocTranslate AI، الموجود على العنوان الإلكتروني <strong>www.doctranslate.ai</strong>.</p>
+
+                <div class="important-note">
+                    <h4>ملاحظة هامة</h4>
+                    <p>باستخدام هذا الموقع، فإنك توافق على الالتزام بهذه الشروط والأحكام بأكملها. إذا لم توافق على أي جزء من هذه الشروط، فيرجى عدم استخدام موقعنا أو خدماتنا.</p>
+                </div>
+            </div>
+
+            <!-- Acceptance of Terms -->
+            <div class="terms-section">
+                <h2><i class="fas fa-handshake"></i> قبول الشروط</h2>
+
+                <h3>١. الموافقة والالتزام</h3>
+                <p>باستخدامك لموقع DocTranslate AI أو أي من خدماته، فإنك توافق صراحةً على الالتزام بهذه الشروط والأحكام وجميع السياسات ذات الصلة، بما في ذلك سياسة الخصوصية وسياسة ملفات تعريف الارتباط.</p>
+
+                <h3>٢. أهلية الاستخدام</h3>
+                <p>يجب أن تكون عمرك ١٨ عاماً أو أكثر لاستخدام خدماتنا. باستخدامك للخدمات، فإنك تؤكد وتضمن أنك:</p>
+                <ul>
+                    <li>تبلغ من العمر ١٨ عاماً أو أكثر</li>
+                    <li>لديك الأهلية القانونية للدخول في اتفاقية ملزمة</li>
+                    <li>لست ممنوعاً من تلقي خدماتنا بموجب أي قانون ساري</li>
+                    <li>ستستخدم الخدمات فقط للأغراض القانونية</li>
+                </ul>
+
+                <h3>٣. التعديلات على الشروط</h3>
+                <p>نحتفظ بالحق في تعديل هذه الشروط والأحكام في أي وقت. سنقوم بإعلامك بأي تغييرات جوهرية عن طريق:</p>
+                <ul>
+                    <li>نشر الإشعار على الموقع</li>
+                    <li>إرسال إشعار عبر البريد الإلكتروني (للمستخدمين المسجلين)</li>
+                    <li>عرض إشعار داخل التطبيق</li>
+                </ul>
+                <p>استمرارك في استخدام الخدمات بعد أي تعديل يعني موافقتك على الشروط المعدلة.</p>
+            </div>
+
+            <!-- User Accounts -->
+            <div class="terms-section">
+                <h2><i class="fas fa-user-circle"></i> الحسابات والمستخدمين</h2>
+
+                <h3>١. إنشاء الحساب</h3>
+                <p>للاستفادة من بعض ميزاتنا، قد تحتاج إلى إنشاء حساب مستخدم. أنت مسؤول عن:</p>
+                <ul>
+                    <li>تقديم معلومات دقيقة وكاملة عند التسجيل</li>
+                    <li>الحفاظ على سرية معلومات حسابك وكلمة المرور</li>
+                    <li>تقيدك بكافة الأنشطة التي تحدث تحت حسابك</li>
+                    <li>إبلاغنا فوراً عن أي استخدام غير مصرح لحسابك</li>
+                </ul>
+
+                <h3>٢. صلاحية الحساب</h3>
+                <p>نحتفظ بالحق في رفض التسجيل أو تعليق أو إنهاء حسابك في أي وقت، بأسباب تشمل ولكن لا تقتصر على:</p>
+                <ul>
+                    <li>انتهاك هذه الشروط والأحكام</li>
+                    <li>السلوك الاحتيالي أو المخادع</li>
+                    <li>الاستخدام غير المصرح به للخدمات</li>
+                    <li>الأنشطة غير القانونية</li>
+                    <li>عدم النشاط لفترة طويلة</li>
+                </ul>
+
+                <div class="warning-box">
+                    <h4><i class="fas fa-exclamation-triangle"></i> تحذير أمني</h4>
+                    <p>أنت المسؤول الوحيد عن الحفاظ على سرية معلومات حسابك. نحن لن نطلب منك أبداً كلمة مرورك عبر البريد الإلكتروني أو الهاتف.</p>
+                </div>
+            </div>
+
+            <!-- Services and Usage -->
+            <div class="terms-section">
+                <h2><i class="fas fa-cogs"></i> الخدمات والاستخدام</h2>
+
+                <h3>١. وصف الخدمات</h3>
+                <p>نقدم خدمات ترجمة المستندات والملفات باستخدام تقنيات الذكاء الاصطناعي. تشمل خدماتنا:</p>
+                <ul>
+                    <li>ترجمة المستندات النصية بجميع الصيغ</li>
+                    <li>ترجمة الصور واستخراج النصوص (OCR)</li>
+                    <li>ترجمة الملفات الممسوحة ضوئياً</li>
+                    <li>الحفاظ على تنسيق الملفات الأصلية</li>
+                    <li>تحويل الملفات إلى صيغ مختلفة</li>
+                </ul>
+
+                <h3>٢. الاستخدام المسموح</h3>
+                <p>يمكنك استخدام خدماتنا فقط للأغراض القانونية والمشروعة. أنت توافق على عدم:</p>
+                <ul>
+                    <li>استخدام الخدمات لأي غرض غير قانوني</li>
+                    <li>انتهاك أي حقوق ملكية فكرية</li>
+                    <li>تحميل أو مشاركة محتوى ضار أو خبيث</li>
+                    <li>التدخل في عمل الخدمات أو إعاقتها</li>
+                    <li>محاولة الوصول غير المصرح به إلى أنظمتنا</li>
+                </ul>
+
+                <h3>٣. القيود والمسؤوليات</h3>
+                <p>بينما نسعى لتقديم خدمات دقيقة، فإننا:</p>
+                <ul>
+                    <li>لا نضمن دقة الترجمة بنسبة ١٠٠٪</li>
+                    <li>لن نكون مسؤولين عن أي أخطاء في الترجمة</li>
+                    <li>نوصي بمراجعة الترجمات الهامة من قبل مترجم بشري</li>
+                    <li>لن نكون مسؤولين عن أي خسائر ناتجة عن الاعتماد على الترجمات</li>
+                </ul>
+
+                <div class="info-box">
+                    <h4><i class="fas fa-lightbulb"></i> نصيحة مهمة</h4>
+                    <p>للترجمات الحساسة أو القانونية أو الطبية، نوصي بشدة بالحصول على ترجمة بشرية احترافية لضمان الدقة المطلقة.</p>
+                </div>
+            </div>
+
+            <!-- Content and Intellectual Property -->
+            <div class="terms-section">
+                <h2><i class="fas fa-copyright"></i> الملكية الفكرية والمحتوى</h2>
+
+                <h3>١. حقوق الملكية</h3>
+                <p>جميع حقوق الملكية الفكرية في الموقع والخدمات، بما في ذلك البرامج والنصوص والتصاميم والشعارات، مملوكة لنا أو مرخصة لنا.</p>
+
+                <h3>٢. ترخيص الاستخدام</h3>
+                <p>نمنحك ترخيصاً محدوداً وغير حصري وغير قابل للتحويل لاستخدام خدماتنا لأغراضك الشخصية أو التجارية، بشرط الالتزام بهذه الشروط.</p>
+
+                <h3>٣. محتوى المستخدم</h3>
+                <p>أنت تحتفظ بجميع حقوق الملكية الفكرية للمحتوى الذي ترفعه. ومع ذلك، من خلال رفع المحتوى، فإنك تمنحنا ترخيصاً لمعالجة هذا المحتوى لتقديم خدمات الترجمة.</p>
+
+                <h3>٤. المحظورات</h3>
+                <p>يمنع رفع أي محتوى:</p>
+                <ul>
+                    <li>ينتهك حقوق الملكية الفكرية للآخرين</li>
+                    <li>غير قانوني أو ضار أو تهديدي</li>
+                    <li>يحتوي على فيروسات أو برمجيات خبيثة</li>
+                    <li>ينتهك خصوصية الآخرين</li>
+                    <li>يحتوي على مواد إباحية أو غير أخلاقية</li>
+                </ul>
+
+                <div class="important-note">
+                    <h4>حقوق الإزالة</h4>
+                    <p>نحتفظ بالحق في رفض أو إزالة أي محتوى نعتقد أنه ينتهك هذه الشروط أو أي قانون ساري، دون إشعار مسبق.</p>
+                </div>
+            </div>
+
+            <!-- Payments and Subscriptions -->
+            <div class="terms-section">
+                <h2><i class="fas fa-credit-card"></i> المدفوعات والاشتراكات</h2>
+
+                <h3>١. الأسعار والفوترة</h3>
+                <p>نحن نقدم خدمات مجانية ومدفوعة. الأسعار المعروضة:</p>
+                <ul>
+                    <li>تشمل جميع الضرائب ما لم ينص على خلاف ذلك</li>
+                    <li>قابلة للتغيير مع إشعار مسبق لمدة ٣٠ يوماً</li>
+                    <li>يتم عرضها بالعملة المحلية لديك</li>
+                </ul>
+
+                <h3>٢. الاشتراكات</h3>
+                <p>الاشتراكات المدفوعة:</p>
+                <ul>
+                    <li>تتجدد تلقائياً ما لم تقم بالإلغاء</li>
+                    <li>يمكن إلغاؤها في أي وقت</li>
+                    <li>لا تستحق استرداد الأموال للفترة المتبقية</li>
+                </ul>
+
+                <table class="terms-table">
+                    <thead>
+                        <tr>
+                            <th>نوع الاشتراك</th>
+                            <th>الفترة</th>
+                            <th>الإلغاء</th>
+                            <th>الاسترداد</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>شهري</td>
+                            <td>٣٠ يوم</td>
+                            <td>أي وقت</td>
+                            <td>لا يوجد</td>
+                        </tr>
+                        <tr>
+                            <td>سنوي</td>
+                            <td>٣٦٥ يوم</td>
+                            <td>أي وقت</td>
+                            <td>نسبي</td>
+                        </tr>
+                        <tr>
+                            <td>مدى الحياة</td>
+                            <td>غير محدد</td>
+                            <td>غير ممكن</td>
+                            <td>لا يوجد</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>٣. طرق الدفع</h3>
+                <p>نقبل طرق دفع متنوعة عبر بوابات دفع آمنة. أنت مسؤول عن:</p>
+                <ul>
+                    <li>ضمان دقة معلومات الدفع</li>
+                    <li>التحقق من صلاحية وسائل الدفع</li>
+                    <li>التأكد من توفر الرصيد الكافي</li>
+                </ul>
+            </div>
+
+            <!-- Privacy and Data -->
+            <div class="terms-section">
+                <h2><i class="fas fa-shield-alt"></i> الخصوصية والبيانات</h2>
+
+                <h3>١. جمع البيانات</h3>
+                <p>نجمع ونستخدم بياناتك وفقاً لسياسة الخصوصية الخاصة بنا. باستخدامك للخدمات، فإنك توافق على جمع ومعالجة بياناتك كما هو موضح في سياسة الخصوصية.</p>
+
+                <h3>٢. أمن البيانات</h3>
+                <p>نحن نستخدم تدابير أمنية معقولة لحماية بياناتك، ولكن لا يمكننا ضمان الأمان المطلق. أنت توافق على:</p>
+                <ul>
+                    <li>استخدام الخدمات على مسؤوليتك الخاصة</li>
+                    <li>اتخاذ الاحتياطات اللازمة لحماية بياناتك</li>
+                    <li>إبلاغنا عن أي خروقات أمنية مشتبه بها</li>
+                </ul>
+
+                <h3>٣. الاحتفاظ بالبيانات</h3>
+                <p>نحتفظ ببياناتك طالما كان ذلك ضرورياً لتقديم الخدمات أو كما هو مطلوب بموجب القانون. يمكنك طلب حذف بياناتك في أي وقت.</p>
+
+                <div class="info-box">
+                    <h4><i class="fas fa-database"></i> معالجة الملفات</h4>
+                    <p>يتم معالجة ملفاتك على خوادم آمنة ويتم حذفها تلقائياً بعد ٣٠ يوماً من المعالجة، ما لم تختر خلاف ذلك.</p>
+                </div>
+            </div>
+
+            <!-- Limitation of Liability -->
+            <div class="terms-section">
+                <h2><i class="fas fa-balance-scale"></i> حدود المسؤولية</h2>
+
+                <h3>١. استبعاد الضمانات</h3>
+                <p>تُقدم الخدمات "كما هي" و"كما هي متاحة". نحن لا نقدم أي ضمانات، صريحة أو ضمنية، بما في ذلك على سبيل المثال لا الحصر:</p>
+                <ul>
+                    <li>ضمانات الملاءمة لغرض معين</li>
+                    <li>ضمانات عدم الانقطاع أو الخلو من الأخطاء</li>
+                    <li>ضمانات دقة أو اكتمال النتائج</li>
+                </ul>
+
+                <h3>٢. الحد من المسؤولية</h3>
+                <p>لن نكون مسؤولين تحت أي ظرف عن:</p>
+                <ul>
+                    <li>أي أضرار غير مباشرة أو تبعية أو خاصة</li>
+                    <li>فقدان الأرباح أو البيانات أو السمعة</li>
+                    <li>أي أضرار ناتجة عن استخدام أو عدم القدرة على استخدام الخدمات</li>
+                </ul>
+
+                <h3>٣. المسؤولية القصوى</h3>
+                <p>في جميع الحالات، لن تتجاوز مسؤوليتنا الإجمالية المبلغ الذي دفعته لنا خلال الـ ١٢ شهراً السابقة للمطالبة.</p>
+
+                <div class="important-note">
+                    <h4>إخلاء المسؤولية القانونية</h4>
+                    <p>الترجمات المقدمة لا تشكل مشورة قانونية أو طبية أو مالية. يجب استشارة متخصص مؤهل للترجمات الحساسة.</p>
+                </div>
+            </div>
+
+            <!-- Termination -->
+            <div class="terms-section">
+                <h2><i class="fas fa-ban"></i> الإنهاء والعقوبات</h2>
+
+                <h3>١. حق الإنهاء</h3>
+                <p>يمكنك إنهاء استخدامك للخدمات في أي وقت عن طريق إلغاء اشتراكك وحذف حسابك.</p>
+
+                <h3>٢. إنهاء من جانبنا</h3>
+                <p>قد نقوم بإنهاء أو تعليق وصولك إلى الخدمات فوراً، دون إشعار مسبق، إذا:</p>
+                <ul>
+                    <li>انتهكت هذه الشروط والأحكام</li>
+                    <li>طلبتها السلطات القانونية</li>
+                    <li>توقفنا عن تقديم الخدمات</li>
+                </ul>
+
+                <h3>٣. آثار الإنهاء</h3>
+                <p>عند الإنهاء:</p>
+                <ul>
+                    <li>ينتهي حقك في استخدام الخدمات فوراً</li>
+                    <li>يجب التوقف عن استخدام أي مواد مسجلة الملكية</li>
+                    <li>قد نحتفظ ببياناتك كما هو مطلوب بموجب القانون</li>
+                </ul>
+            </div>
+
+            <!-- Governing Law -->
+            <div class="terms-section">
+                <h2><i class="fas fa-gavel"></i> القانون الحاكم والتسوية</h2>
+
+                <h3>١. القانون الحاكم</h3>
+                <p>تخضع هذه الشروط والأحكام وتفسر وفقاً لقوانين المملكة العربية السعودية، دون اعتبار لأحكام تنازع القوانين.</p>
+
+                <h3>٢. تسوية المنازعات</h3>
+                <p>نحن نفضل تسوية المنازعات ودياً. في حالة عدم التوصل إلى حل، فإنك توافق على:</p>
+                <ul>
+                    <li>التقدم أولاً بالمنازعات إلى الوساطة</li>
+                    <li>اللجوء إلى التحكيم إذا فشلت الوساطة</li>
+                    <li>الاختصاص الحصري لمحاكم الرياض</li>
+                </ul>
+
+                <h3>٣. البنود العامة</h3>
+                <p>إذا تبين أن أي بند من هذه الشروط غير قابل للتطبيق، فإن ذلك لا يؤثر على صحة وكفاءة البنود الأخرى.</p>
+            </div>
+
+            <!-- Acceptance Box -->
+            <div class="acceptance-section">
+                <h3>قبول الشروط والأحكام</h3>
+                <p>باستمرارك في استخدام موقع DocTranslate AI وخدماته، فإنك تؤكد أنك قد قرأت وفهمت ووافقت على الالتزام بكافة الشروط والأحكام الواردة في هذه الوثيقة.</p>
+                <p>إذا كان لديك أي أسئلة أو استفسارات حول هذه الشروط، يرجى الاتصال بنا قبل استخدام الخدمات.</p>
+                <button class="cta-button" onclick="scrollToContact()" style="margin: 0 auto; background-color: var(--secondary);">
+                    <i class="fas fa-question-circle"></i>
+                    لديك استفسار؟ اتصل بنا
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="container">
+        <div class="contact-section" id="contactSection">
+            <h2 style="color: var(--primary); margin-bottom: 2rem; text-align: center;">
+                <i class="fas fa-headset"></i> للاستفسارات القانونية
+            </h2>
+            <p style="text-align: center; margin-bottom: 2rem; color: var(--gray);">
+                للاستفسارات المتعلقة بهذه الشروط والأحكام أو أي مسائل قانونية أخرى، يرجى التواصل معنا عبر:
+            </p>
+
+            <div class="contact-grid">
+                <div class="contact-method">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h4>البريد الإلكتروني العام</h4>
+                    <p>للاستفسارات العامة والأسئلة حول الشروط</p>
+                    <a href="mailto:slimaneouchair066@gmail.com" class="contact-link">
+                        slimaneouchair066@gmail.com
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <div class="contact-method">
+                    <div class="contact-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h4>الشؤون القانونية</h4>
+                    <p>للتواصل المباشر مع القسم القانوني</p>
+                    <a href="mailto:legal@doctranslate.ai" class="contact-link">
+                        legal@doctranslate.ai
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <div class="contact-method">
+                    <div class="contact-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h4>البريد العادي</h4>
+                    <p>للمراسلات الرسمية والطلبات القانونية</p>
+                    <p style="direction: ltr; text-align: right; color: var(--gray);">
+                        DocTranslate AI Legal Department<br>
+                        Al Olaya District<br>
+                        Riyadh 12345-6789<br>
+                        Kingdom of Saudi Arabia
+                    </p>
+                </div>
+            </div>
+
+            <div class="info-box" style="margin-top: 2rem;">
+                <h4><i class="fas fa-clock"></i> وقت الاستجابة القانوني</h4>
+                <p>نلتزم بالرد على جميع الاستفسارات والطلبات القانونية خلال ٥-١٠ أيام عمل، وفقاً لمتطلبات القوانين المعمول بها.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>DocTranslate AI</h4>
+                    <div class="footer-links">
+                        <a href="index.html" class="footer-link">الرئيسية</a>
+                        <a href="about.html" class="footer-link">من نحن</a>
+                        <a href="services.html" class="footer-link">الخدمات</a>
+                        <a href="pricing.html" class="footer-link">الأسعار</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>المستندات القانونية</h4>
+                    <div class="footer-links">
+                        <a href="terms.html" class="footer-link">الشروط والأحكام</a>
+                        <a href="privacy.html" class="footer-link">سياسة الخصوصية</a>
+                        <a href="cookies.html" class="footer-link">ملفات تعريف الارتباط</a>
+                        <a href="gdpr.html" class="footer-link">الامتثال لـ GDPR</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>الدعم والمساعدة</h4>
+                    <div class="footer-links">
+                        <a href="help.html" class="footer-link">المركز المساعدة</a>
+                        <a href="contact.html" class="footer-link">اتصل بنا</a>
+                        <a href="faq.html" class="footer-link">الأسئلة الشائعة</a>
+                        <a href="status.html" class="footer-link">حالة النظام</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>تابعنا</h4>
+                    <div class="footer-links">
+                        <a href="https://twitter.com" class="footer-link" target="_blank">
+                            <i class="fab fa-twitter"></i> تويتر
+                        </a>
+                        <a href="https://linkedin.com" class="footer-link" target="_blank">
+                            <i class="fab fa-linkedin"></i> لينكد إن
+                        </a>
+                        <a href="https://github.com" class="footer-link" target="_blank">
+                            <i class="fab fa-github"></i> جيت هاب
+                        </a>
+                        <a href="https://youtube.com" class="footer-link" target="_blank">
+                            <i class="fab fa-youtube"></i> يوتيوب
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2024 DocTranslate AI. جميع الحقوق محفوظة. الشروط والأحكام سارية المفعول اعتباراً من ١ يناير ٢٠٢٤.</p>
+                <p style="margin-top: 10px; font-size: 0.9rem;">آخر تحديث: ١٠ مارس ٢٠٢٤ | الإصدار: ٢.١</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Back to Top Button
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTop.style.display = 'flex';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Scroll to contact section
+        function scrollToContact() {
+            document.getElementById('contactSection').scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+
+        // Print functionality
+        function setupPrint() {
+            const printBtn = document.querySelector('.print-button');
+            if (printBtn) {
+                printBtn.addEventListener('click', function() {
+                    window.print();
+                });
+            }
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Highlight current section on scroll
+        const sections = document.querySelectorAll('.terms-section');
+        const navLinks = document.querySelectorAll('.footer-link');
+
+        window.addEventListener('scroll', function() {
+            let current = '';
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+
+                if (pageYOffset >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+        });
+
+        // Initialize print button
+        setupPrint();
+
+        // Auto-update date
+        document.addEventListener('DOMContentLoaded', function() {
+            const updateDate = document.querySelector('.copyright p:nth-child(2)');
+            if (updateDate) {
+                const today = new Date();
+                const options = { year: 'numeric', month: 'long', day: 'numeric' };
+                const dateString = today.toLocaleDateString('ar-SA', options);
+                updateDate.innerHTML = `آخر تحديث: ${dateString} | الإصدار: ٢.١`;
+            }
+        });
+
+        // Add visual feedback for important notes
+        document.querySelectorAll('.important-note, .warning-box, .info-box').forEach(box => {
+            box.addEventListener('click', function() {
+                this.style.transform = 'scale(1.02)';
+                this.style.transition = 'transform 0.2s ease';
+
+                setTimeout(() => {
+                    this.style.transform = 'scale(1)';
+                }, 200);
+            });
+        });
+
+        // Initialize animations on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe terms sections
+        document.querySelectorAll('.terms-section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(section);
+        });
+
+        // Observe contact methods
+        document.querySelectorAll('.contact-method').forEach(method => {
+            method.style.opacity = '0';
+            method.style.transform = 'translateY(20px)';
+            method.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(method);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1167 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من نحن - DocTranslate AI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2d5af1;
+            --primary-dark: #1a3dc7;
+            --secondary: #00d4aa;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gray: #64748b;
+            --gray-light: #e2e8f0;
+            --border-radius: 12px;
+            --shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.15);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fb;
+            color: var(--dark);
+            line-height: 1.8;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--dark) 0%, #1e293b 100%);
+            color: white;
+            padding: 2rem 0;
+            margin-bottom: 3rem;
+            box-shadow: var(--shadow);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            background: var(--primary);
+            width: 50px;
+            height: 50px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+
+        .logo-text {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+            .logo-text span {
+                color: var(--secondary);
+            }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-link {
+            color: var(--gray-light);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+            .nav-link:hover {
+                color: white;
+            }
+
+            .nav-link.active {
+                color: var(--secondary);
+            }
+
+                .nav-link.active::after {
+                    content: '';
+                    position: absolute;
+                    bottom: 0;
+                    right: 0;
+                    width: 100%;
+                    height: 2px;
+                    background-color: var(--secondary);
+                }
+
+        .cta-button {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border: none;
+            cursor: pointer;
+        }
+
+            .cta-button:hover {
+                background-color: var(--primary-dark);
+                transform: translateY(-2px);
+                box-shadow: var(--shadow);
+            }
+
+        /* Hero Section */
+        .hero {
+            padding: 4rem 0;
+            text-align: center;
+            background: linear-gradient(135deg, #f0f4ff 0%, #e6f7ff 100%);
+            border-radius: var(--border-radius);
+            margin-bottom: 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+            .hero::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                right: 0;
+                width: 300px;
+                height: 300px;
+                background: linear-gradient(45deg, var(--primary), transparent);
+                border-radius: 50%;
+                transform: translate(30%, -30%);
+                opacity: 0.1;
+            }
+
+            .hero::after {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 200px;
+                height: 200px;
+                background: linear-gradient(45deg, var(--secondary), transparent);
+                border-radius: 50%;
+                transform: translate(-30%, 30%);
+                opacity: 0.1;
+            }
+
+            .hero h1 {
+                font-size: 3.2rem;
+                margin-bottom: 1.5rem;
+                color: var(--dark);
+                position: relative;
+                z-index: 1;
+            }
+
+                .hero h1 span {
+                    color: var(--primary);
+                    position: relative;
+                }
+
+                    .hero h1 span::after {
+                        content: '';
+                        position: absolute;
+                        bottom: 5px;
+                        left: 0;
+                        width: 100%;
+                        height: 8px;
+                        background-color: rgba(0, 212, 170, 0.2);
+                        z-index: -1;
+                    }
+
+            .hero p {
+                font-size: 1.2rem;
+                color: var(--gray);
+                max-width: 800px;
+                margin: 0 auto 2rem;
+                position: relative;
+                z-index: 1;
+            }
+
+        /* Mission Section */
+        .mission-section {
+            padding: 4rem 0;
+            background-color: white;
+            border-radius: var(--border-radius);
+            margin-bottom: 4rem;
+            box-shadow: var(--shadow);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+            .section-title h2 {
+                font-size: 2.5rem;
+                color: var(--dark);
+                margin-bottom: 1rem;
+                position: relative;
+                display: inline-block;
+            }
+
+                .section-title h2::after {
+                    content: '';
+                    position: absolute;
+                    bottom: -10px;
+                    right: 50%;
+                    transform: translateX(50%);
+                    width: 80px;
+                    height: 4px;
+                    background-color: var(--secondary);
+                    border-radius: 2px;
+                }
+
+            .section-title p {
+                color: var(--gray);
+                max-width: 700px;
+                margin: 0 auto;
+                font-size: 1.1rem;
+            }
+
+        .mission-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .mission-card {
+            background-color: #f8fafc;
+            border-radius: var(--border-radius);
+            padding: 2.5rem 2rem;
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            border: 2px solid transparent;
+        }
+
+            .mission-card:hover {
+                transform: translateY(-10px);
+                border-color: var(--primary);
+                box-shadow: var(--shadow-lg);
+            }
+
+            .mission-card::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                right: 0;
+                width: 60px;
+                height: 60px;
+                background: linear-gradient(135deg, var(--primary), transparent);
+                border-radius: 0 0 0 100%;
+                opacity: 0.1;
+            }
+
+        .mission-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .mission-card h3 {
+            font-size: 1.5rem;
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+
+        .mission-card p {
+            color: var(--gray);
+            line-height: 1.7;
+        }
+
+        /* Team Section */
+        .team-section {
+            padding: 4rem 0;
+            margin-bottom: 4rem;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .team-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+            .team-card:hover {
+                transform: translateY(-10px);
+                box-shadow: var(--shadow-lg);
+            }
+
+        .team-image {
+            height: 250px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+            .team-image img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            .team-image i {
+                font-size: 5rem;
+                color: rgba(255, 255, 255, 0.9);
+            }
+
+        .team-info {
+            padding: 2rem;
+            text-align: center;
+        }
+
+            .team-info h3 {
+                font-size: 1.4rem;
+                color: var(--dark);
+                margin-bottom: 0.5rem;
+            }
+
+            .team-info .position {
+                color: var(--primary);
+                font-weight: 600;
+                margin-bottom: 1rem;
+                display: block;
+            }
+
+            .team-info p {
+                color: var(--gray);
+                margin-bottom: 1.5rem;
+                font-size: 0.95rem;
+            }
+
+        .team-social {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--gray-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--dark);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+            .social-link:hover {
+                background-color: var(--primary);
+                color: white;
+                transform: translateY(-3px);
+            }
+
+        /* Values Section */
+        .values-section {
+            padding: 4rem 0;
+            background-color: white;
+            border-radius: var(--border-radius);
+            margin-bottom: 4rem;
+            box-shadow: var(--shadow);
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .value-item {
+            text-align: center;
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+        }
+
+            .value-item:hover {
+                background-color: #f8fafc;
+                transform: translateY(-5px);
+            }
+
+        .value-icon {
+            width: 70px;
+            height: 70px;
+            background-color: rgba(45, 90, 241, 0.1);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 1.8rem;
+            color: var(--primary);
+        }
+
+        .value-item h3 {
+            font-size: 1.3rem;
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+
+        .value-item p {
+            color: var(--gray);
+            font-size: 0.95rem;
+        }
+
+        /* Contact CTA */
+        .contact-cta {
+            padding: 5rem 0;
+            background: linear-gradient(135deg, var(--dark) 0%, #1e293b 100%);
+            color: white;
+            border-radius: var(--border-radius);
+            text-align: center;
+            margin-bottom: 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+            .contact-cta::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                right: 0;
+                width: 300px;
+                height: 300px;
+                background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+                border-radius: 50%;
+                transform: translate(30%, -30%);
+            }
+
+            .contact-cta h2 {
+                font-size: 2.5rem;
+                margin-bottom: 1.5rem;
+                position: relative;
+                z-index: 1;
+            }
+
+            .contact-cta p {
+                color: #cbd5e1;
+                font-size: 1.1rem;
+                max-width: 700px;
+                margin: 0 auto 2.5rem;
+                position: relative;
+                z-index: 1;
+            }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem 1.5rem;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+        }
+
+            .contact-method:hover {
+                background-color: rgba(255, 255, 255, 0.2);
+                transform: translateY(-3px);
+            }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+        }
+
+        .contact-details h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .contact-details a, .contact-details p {
+            color: #e2e8f0;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+            .contact-details a:hover {
+                color: var(--secondary);
+            }
+
+        /* Footer */
+        footer {
+            background-color: #0f172a;
+            color: white;
+            padding: 3rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-column h4 {
+            color: var(--secondary);
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .footer-link {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+            .footer-link:hover {
+                color: white;
+            }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #334155;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+
+        /* Language Switcher */
+        .language-switcher {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+        }
+
+        .language-btn {
+            background-color: white;
+            color: var(--dark);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+            .language-btn:hover {
+                background-color: var(--primary);
+                color: white;
+                transform: scale(1.1);
+            }
+
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background-color: var(--primary);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: none;
+            z-index: 1000;
+        }
+
+            .back-to-top:hover {
+                background-color: var(--primary-dark);
+                transform: translateY(-5px);
+            }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .header-content {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .nav-links {
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .contact-method {
+                flex-direction: column;
+                text-align: center;
+                width: 100%;
+                max-width: 300px;
+            }
+
+            .language-switcher, .back-to-top {
+                left: 15px;
+            }
+
+            .language-btn, .back-to-top {
+                width: 45px;
+                height: 45px;
+                font-size: 1.2rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero {
+                padding: 3rem 1.5rem;
+            }
+
+                .hero h1 {
+                    font-size: 1.8rem;
+                }
+
+            .mission-card, .team-card, .value-item {
+                padding: 1.5rem;
+            }
+
+            .contact-cta {
+                padding: 3rem 1.5rem;
+            }
+
+                .contact-cta h2 {
+                    font-size: 1.8rem;
+                }
+        }
+    </style>
+</head>
+<body>
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button class="language-btn" onclick="window.location.href='index.html'">
+            <i class="fas fa-home"></i>
+        </button>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <div class="logo-text">Doc<span>Translate</span> AI</div>
+                </div>
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-link">الرئيسية</a>
+                    <a href="about.html" class="nav-link active">من نحن</a>
+                    <a href="services.html" class="nav-link">الخدمات</a>
+                    <a href="pricing.html" class="nav-link">الأسعار</a>
+                    <a href="contact.html" class="nav-link">اتصل بنا</a>
+                </nav>
+                <a href="index.html#upload" class="cta-button">
+                    <i class="fas fa-rocket"></i>
+                    ابدأ الترجمة
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>نحن <span>DocTranslate AI</span> - رواد في ترجمة المستندات بالذكاء الاصطناعي</h1>
+            <p>نحن فريق من المطورين والمتخصصين في الذكاء الاصطناعي واللغويات، ملتزمون بإزالة الحواجز اللغوية وتمكين التواصل العالمي من خلال تقنيات الترجمة المتقدمة.</p>
+            <a href="#contact" class="cta-button" style="margin: 0 auto;">
+                <i class="fas fa-handshake"></i>
+                تواصل معنا
+            </a>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>رسالتنا ورؤيتنا</h2>
+                <p>نسعى لخلق عالم بدون حواجز لغوية، حيث يمكن لأي شخص الوصول إلى المعلومات بلغته المفضلة</p>
+            </div>
+
+            <div class="mission-grid">
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>رسالتنا</h3>
+                    <p>تقديم حلول ترجمة ذكية ودقيقة تعمل على تحسين التواصل بين الثقافات وتسهيل تبادل المعرفة عبر الحدود اللغوية، مع الحفاظ على الجوهر والسياق الأصلي للمحتوى.</p>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>رؤيتنا</h3>
+                    <p>أن نكون المنصة الرائدة عالمياً في ترجمة المستندات الذكية، التي تعتمد على أحدث تقنيات الذكاء الاصطناعي لتقديم تجربة ترجمة لا تضاهى في الدقة والسرعة والاحترافية.</p>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>هدفنا</h3>
+                    <p>تمكين الأفراد والشركات من التواصل بشكل فعال عبر اللغات المختلفة، ودعم المشاريع التعليمية والبحثية، والمساهمة في بناء مجتمع معرفي عالمي مترابط.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>فريق العمل</h2>
+                <p>نخبة من الخبراء والمتخصصين الذين يعملون معاً لتحقيق رؤيتنا</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="team-info">
+                        <h3>سليمان وشير</h3>
+                        <span class="position">المؤسس والرئيس التنفيذي</span>
+                        <p>خبير في تقنيات الذكاء الاصطناعي واللغويات الحاسوبية، قاد فريق تطوير خوارزميات الترجمة المتقدمة.</p>
+                        <div class="team-social">
+                            <a href="https://linkedin.com" class="social-link" target="_blank">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="mailto:slimaneouchair066@gmail.com" class="social-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="https://twitter.com" class="social-link" target="_blank">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="team-info">
+                        <h3>عمر التونسي</h3>
+                        <span class="position">مدير الهندسة</span>
+                        <p>مهندس برمجيات ذو خبرة 10 سنوات في تطوير أنظمة الذكاء الاصطناعي والترجمة الآلية.</p>
+                        <div class="team-social">
+                            <a href="https://linkedin.com" class="social-link" target="_blank">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="mailto:engineering@doctranslate.ai" class="social-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="https://github.com" class="social-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <div class="team-info">
+                        <h3>سارة محمد</h3>
+                        <span class="position">مديرة اللغويات</span>
+                        <p>متخصصة في اللغويات التطبيقية مع خبرة في تطوير أنظمة الترجمة الآلية وتدريب النماذج اللغوية.</p>
+                        <div class="team-social">
+                            <a href="https://linkedin.com" class="social-link" target="_blank">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="mailto:linguistics@doctranslate.ai" class="social-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="https://twitter.com" class="social-link" target="_blank">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="team-info">
+                        <h3>فريق الدعم</h3>
+                        <span class="position">خدمة العملاء والدعم الفني</span>
+                        <p>فريق متكامل من خبراء الدعم الفني وخدمة العملاء متاحون على مدار الساعة لمساعدتكم.</p>
+                        <div class="team-social">
+                            <a href="https://linkedin.com" class="social-link" target="_blank">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="mailto:support@doctranslate.ai" class="social-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="https://twitter.com" class="social-link" target="_blank">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>قيمنا الأساسية</h2>
+                <p>المبادئ التي توجه أعمالنا وقراراتنا اليومية</p>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-item">
+                    <div class="value-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>الدقة والجودة</h3>
+                    <p>نلتزم بأعلى معايير الجودة والدقة في كل ترجمة نقدمها، مع مراعاة السياق والمصطلحات المتخصصة.</p>
+                </div>
+
+                <div class="value-item">
+                    <div class="value-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>الخصوصية والأمان</h3>
+                    <p>نحمي بيانات عملائنا ومستنداتهم بأحدث تقنيات التشفير والأمان، ونلتزم بأعلى معايير الخصوصية.</p>
+                </div>
+
+                <div class="value-item">
+                    <div class="value-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>الابتكار المستمر</h3>
+                    <p>نستثمر في البحث والتطوير لنقدم دائماً أحدث تقنيات الذكاء الاصطناعي والترجمة الآلية.</p>
+                </div>
+
+                <div class="value-item">
+                    <div class="value-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>رضا العملاء</h3>
+                    <p>نضع عملائنا في مركز اهتمامنا، ونسعى دائماً لتجاوز توقعاتهم وتقديم تجربة استثنائية.</p>
+                </div>
+
+                <div class="value-item">
+                    <div class="value-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>التنوع والشمول</h3>
+                    <p>نحترم التنوع الثقافي واللغوي، ونسعى لتمكين التواصل بين جميع الثقافات واللغات.</p>
+                </div>
+
+                <div class="value-item">
+                    <div class="value-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>الشفافية والنزاهة</h3>
+                    <p>نتمسك بأعلى معايير النزاهة والشفافية في جميع تعاملاتنا وخدماتنا.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="contact-cta" id="contact">
+        <div class="container">
+            <h2>تواصل معنا</h2>
+            <p>نحن هنا للإجابة على استفساراتكم وتقديم الدعم الفني والاستشارات المتخصصة. لا تتردد في التواصل معنا عبر أي من القنوات التالية:</p>
+
+            <div class="contact-info">
+                <div class="contact-method">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>البريد الإلكتروني</h4>
+                        <a href="mailto:slimaneouchair066@gmail.com">slimaneouchair066@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-method">
+                    <div class="contact-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>الدعم الفني</h4>
+                        <a href="mailto:support@doctranslate.ai">support@doctranslate.ai</a>
+                    </div>
+                </div>
+
+                <div class="contact-method">
+                    <div class="contact-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>الشراكات والأعمال</h4>
+                        <a href="mailto:partnerships@doctranslate.ai">partnerships@doctranslate.ai</a>
+                    </div>
+                </div>
+            </div>
+
+            <p style="margin-top: 3rem; color: #94a3b8; font-size: 1rem;">
+                <i class="fas fa-clock"></i> وقت الاستجابة: نعمل على مدار الساعة طوال أيام الأسبوع<br>
+                <i class="fas fa-check-circle"></i> نضمن الرد على جميع الاستفسارات خلال 24 ساعة
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>DocTranslate AI</h4>
+                    <div class="footer-links">
+                        <a href="index.html" class="footer-link">الرئيسية</a>
+                        <a href="about.html" class="footer-link">من نحن</a>
+                        <a href="services.html" class="footer-link">الخدمات</a>
+                        <a href="pricing.html" class="footer-link">الأسعار</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>الموارد</h4>
+                    <div class="footer-links">
+                        <a href="blog.html" class="footer-link">المدونة</a>
+                        <a href="docs.html" class="footer-link">التوثيق</a>
+                        <a href="api.html" class="footer-link">واجهة API</a>
+                        <a href="status.html" class="footer-link">حالة النظام</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>القوانين</h4>
+                    <div class="footer-links">
+                        <a href="privacy.html" class="footer-link">سياسة الخصوصية</a>
+                        <a href="terms.html" class="footer-link">شروط الاستخدام</a>
+                        <a href="cookies.html" class="footer-link">ملفات تعريف الارتباط</a>
+                        <a href="gdpr.html" class="footer-link">الامتثال لـ GDPR</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>تابعنا</h4>
+                    <div class="footer-links">
+                        <a href="https://twitter.com" class="footer-link" target="_blank">
+                            <i class="fab fa-twitter"></i> تويتر
+                        </a>
+                        <a href="https://linkedin.com" class="footer-link" target="_blank">
+                            <i class="fab fa-linkedin"></i> لينكد إن
+                        </a>
+                        <a href="https://github.com" class="footer-link" target="_blank">
+                            <i class="fab fa-github"></i> جيت هاب
+                        </a>
+                        <a href="https://youtube.com" class="footer-link" target="_blank">
+                            <i class="fab fa-youtube"></i> يوتيوب
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2024 DocTranslate AI. جميع الحقوق محفوظة. ترجمة المستندات بدقة ذكاء اصطناعي.</p>
+                <p style="margin-top: 10px;">تم تطوير هذا المشروع بدقة وحرفية عالية لتلبية احتياجات المترجمين والمطورين حول العالم</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Back to Top Button
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTop.style.display = 'flex';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+
+        backToTop.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Team card animation on hover
+        document.querySelectorAll('.team-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                const icon = this.querySelector('.team-image i');
+                if (icon) {
+                    icon.style.transform = 'scale(1.1)';
+                    icon.style.transition = 'transform 0.3s ease';
+                }
+            });
+
+            card.addEventListener('mouseleave', function() {
+                const icon = this.querySelector('.team-image i');
+                if (icon) {
+                    icon.style.transform = 'scale(1)';
+                }
+            });
+        });
+
+        // Contact email copy functionality
+        document.querySelectorAll('a[href^="mailto:"]').forEach(emailLink => {
+            emailLink.addEventListener('click', function(e) {
+                // Allow default behavior for mailto links
+                // Additional functionality can be added here if needed
+                console.log('Contact email clicked:', this.href);
+            });
+        });
+
+        // Initialize animations on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe mission cards
+        document.querySelectorAll('.mission-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(card);
+        });
+
+        // Observe team cards
+        document.querySelectorAll('.team-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(card);
+        });
+
+        // Observe value items
+        document.querySelectorAll('.value-item').forEach(item => {
+            item.style.opacity = '0';
+            item.style.transform = 'translateY(20px)';
+            item.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(item);
+        });
+    </script>
+</body>
+</html>
